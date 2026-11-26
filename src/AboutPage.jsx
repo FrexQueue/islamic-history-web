@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 const creators=[
   {number:'01',role:'DEVELOPMENT & PEMROGRAMAN',name:'Muhammad Fakhrizqi',photo:'/images/muhammad-fakhrizqi.png',description:'Mengatur tahap development dan pemrograman website, dari sketsa hingga tahap deployment.'},
-  {number:'02',role:'IDE · RISET · PENULISAN',name:'Alif Zulhilmi Aqeel Kemur',description:'Menyusun ide, riset, penulisan, dan dokumentasi tentang peradaban Islam.'},
+  {number:'02',role:'IDE · RISET · PENULISAN',name:'Alif Zulhilmi Aqeel Kemur',photo:'/images/alif-zulhilmi-aqeel-kemur.jpg',description:'Menyusun ide, riset, penulisan, dan dokumentasi tentang peradaban Islam.'},
 ]
 
 function PortraitPlaceholder({number}){
